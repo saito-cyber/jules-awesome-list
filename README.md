@@ -4,7 +4,7 @@
 
 <div align="center">
   <h1>Awesome Jules Prompts 🌟</h1>
-  <p>Curated prompts for Jules, an async coding agent from Google Labs.</p>
+  <p>A curated collection of effective prompts for Jules, the AI coding agent from Google Labs. This repository is designed to help developers maximize their productivity and creativity when working with Jules.</p>
   <br>
   <a href="https://jules.google.com">Visit Jules</a> •
   <a href="#contributing">Contribute</a>
@@ -12,9 +12,30 @@
 
 ---
 
+## Introduction
+
+Jules is an advanced AI coding agent created by Google Labs to assist developers with a wide range of programming tasks. This repository serves as a community-driven collection of prompts that are proven to be effective for interacting with Jules. Whether you're a new user or an experienced pro, these prompts can help you streamline your workflow, debug complex issues, and even generate creative solutions.
+
+## How to Use
+
+To use these prompts, simply copy and paste them into your conversation with Jules. You can adapt them to fit your specific needs by replacing placeholders like `{a specific file}` or `{a specific error}` with the relevant details from your project.
+
+For best results:
+- Be as specific as possible in your prompts.
+- Combine or modify prompts to suit your unique challenges.
+- Experiment with different phrasings to see what works best for your use case.
+
+## Setup
+
+There is no special setup required to use these prompts. All you need is access to Jules.
+
+---
+
 ## Table of Contents
 
-- [Table of Contents](#table-of-contents)
+- [Introduction](#introduction)
+- [How to Use](#how-to-use)
+- [Setup](#setup)
 - [Everyday Dev Tasks](#everyday-dev-tasks)
 - [Debugging](#debugging)
 - [Documentation](#documentation)
@@ -22,7 +43,7 @@
 - [Package Management](#package-management)
 - [AI-Native Tasks](#ai-native-tasks)
 - [Context](#context)
-- [Fun \& Experimental](#fun--experimental)
+- [Fun & Experimental](#fun--experimental)
 - [Start from Scratch](#start-from-scratch)
 - [Contributing](#contributing)
 
